@@ -1,4 +1,4 @@
-# Hi, I'm Sadiq! 👋
+# Hi, I'm Sadiq Azizli! 👋
 
 🎓 Computer Engineering Student
 
