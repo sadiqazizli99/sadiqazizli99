@@ -1,4 +1,4 @@
-# Hi, I'm Sadiq Azizli! 👋
+# Hi, I'm Sadiq! 👋
 
 🎓 Computer Engineering Student
 
@@ -20,7 +20,7 @@
 - **Backend:** Java, Spring Boot, Spring Data JPA, REST APIs
 - **Frontend:** React.js, HTML5, CSS3, JavaScript
 - **Database:** PostgreSQL
-- **Tools:** Git, GitHub, IntelliJ IDEA, VS Code, Postman
+- **Tools:** Git, GitHub, IntelliJ IDEA, VS Code, Postman, Swagger
 
 ### 🌱 Currently Learning
 
